@@ -7,13 +7,9 @@
 [![Latest release](https://img.shields.io/github/v/release/nimbarkparam/Voxmelt-releases?label=latest)](https://github.com/nimbarkparam/Voxmelt-releases/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-lightgrey)](https://voxmelt.com/download)
 
-Voxmelt turns speech into text on your own machine. Press a hotkey in any app and speak: the text
-goes on your clipboard or is pasted where you are typing. Dictation runs on your CPU with NVIDIA's
-Parakeet v3, so no graphics card is needed. With an NVIDIA GPU, a local model rewrites, summarises
-or translates what you dictated in one click.
+Offline dictation for Windows: get its most accurate results on an NVIDIA graphics card or dictate on your CPU, as you choose, then tidy or rewrite the text with an AI on your own PC. The AI studio needs an NVIDIA graphics card with 6 GB or more; dictation runs on an NVIDIA card or your CPU, your pick.
 
-Your audio and text never leave the PC. It works with Wi-Fi off once the models are downloaded, and
-there are no usage analytics or crash reports by default.
+In our published benchmark of read speech, Whisper large-v3 on an NVIDIA RTX 3080 Ti scored 7.8% word error overall and Parakeet v3 on a plain CPU 11.9%; on the fast-speech clip the CPU engine won, 2.0% against 3.1%. The harness is MIT licensed and public: both engine runners, the scorer and our reference transcripts. The recordings are not included, because they are a real person's voice.
 
 > **The name is Voxmelt** - vox + melt. If a search engine "corrected" your spelling on the way
 > here, you are in the right place.
