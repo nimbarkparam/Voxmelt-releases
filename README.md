@@ -1,6 +1,6 @@
 # Voxmelt
 
-**Private voice-to-text for any Windows PC, plus an on-device AI text studio.**
+**Offline dictation for Windows on your NVIDIA GPU or CPU, your pick, and an AI on your own PC to tidy or rewrite it.**
 
 [![Get Voxmelt from the Microsoft Store](https://img.shields.io/badge/Microsoft%20Store-Download-0078D4?logo=microsoft&logoColor=white)](https://apps.microsoft.com/detail/9PFCDCVKK1NQ)
 [![Website](https://img.shields.io/badge/voxmelt.com-Website-3b8bdb)](https://voxmelt.com)

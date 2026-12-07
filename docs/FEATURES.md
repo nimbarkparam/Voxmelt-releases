@@ -25,11 +25,11 @@ This document is the complete feature reference. It is the public mirror of what
 
 ## Dictation: speech to text
 
-### Dictation that runs on your CPU, with no graphics card
+### Choosing the engine
 
-NVIDIA's **Parakeet TDT 0.6B v3** transcribes in real time on ordinary CPU cores, at roughly **12x realtime**, ready about **4 seconds** after launch. No graphics card is involved and it uses **zero VRAM**, which means two things: Voxmelt runs on any modern Windows laptop, and on a machine that does have a GPU, the card stays entirely free for other work.
+You pick the engine on the Models page: Whisper Large v3 on an NVIDIA graphics card, or Parakeet v3 on your CPU. Every engine works offline once its model is downloaded. Speed counts processing time against a warm model: Whisper large-v3 on the RTX 3080 Ti processed each clip 9.6 to 15.2 times faster than it played, at 4.2 GB peak graphics memory; Parakeet v3 on the CPU 11.3 to 12.9 times faster, with no graphics memory. On the Models page you can free the graphics card after 1, 5, 15 or 30 idle minutes, so games and other apps get the memory back.
 
-This is the default engine and the whole product rather than a trial mode. Coverage is **English plus 24 European languages**.
+Coverage is **English plus 24 European languages**.
 
 ### The Whisper engine, when you need it
 
@@ -93,7 +93,7 @@ Token-level streaming, cancel mid-run, and per-run tracking. Ollama is reached o
 
 ## Voiceover: text to speech
 
-Turn any script into narration without a recording booth. **Four voice personas across eight delivery tones - 32 combinations** - generated locally, with WAV export. Runs on the CPU, so it needs no graphics card, and there are no per-character cloud TTS fees because there is no cloud involved.
+Turn any script into narration without a recording booth. **Four voice personas across eight delivery tones - 32 combinations** - generated locally, with WAV export.
 
 Also used for read-back: have Voxmelt read text aloud to you rather than the other way round.
 
