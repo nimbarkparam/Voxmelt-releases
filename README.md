@@ -14,6 +14,41 @@ In our published benchmark of read speech, Whisper large-v3 on an NVIDIA RTX 308
 > **The name is Voxmelt** - vox + melt. If a search engine "corrected" your spelling on the way
 > here, you are in the right place.
 
+
+## What is Voxmelt?
+
+Voxmelt is an offline dictation app for Windows 10 and 11. It turns your speech into text on your own PC, with Whisper large-v3 on an NVIDIA GPU or Parakeet v3 on your CPU. Your voice never leaves your PC.
+
+## Who is it for?
+
+People who would rather talk than type and want their audio kept off the cloud: writers, developers who prompt AI agents all day, and people for whom typing hurts.
+
+## How accurate is it?
+
+In our published benchmark of read speech, Whisper large-v3 on an NVIDIA RTX 3080 Ti scored 7.8% word error overall and Parakeet v3 on a plain CPU 11.9%; on the fast-speech clip the CPU engine won, 2.0% against 3.1%. Method and clips: https://voxmelt.com/benchmark
+
+## Does Voxmelt work offline?
+
+Yes. Voxmelt downloads its speech engine and speech model, about 0.8 to 1.1 GB in all; once both are on your PC, dictation works with Wi-Fi off. Paid licences keep working offline for 30 days after their last check.
+
+## Is Voxmelt free?
+
+Yes, there is a free tier: a 15-day trial of everything, once per PC, no card, then 60 minutes of dictation a day. Pro is $49 once and Studio is $99 once, with no subscription.
+
+## Do I need an NVIDIA GPU to use Voxmelt?
+
+No. The AI studio needs an NVIDIA graphics card with 6 GB or more; dictation runs on an NVIDIA card or your CPU, your pick.
+
+## Where do I download Voxmelt?
+
+From the Microsoft Store at https://apps.microsoft.com/detail/9PFCDCVKK1NQ, which installs with no Windows warning. A direct installer is at https://voxmelt.com/download.
+
+## Dictate to AI agents on Windows, offline
+
+1. Press the Voxmelt hotkey and speak.
+2. Your PC turns your speech into text; once the speech model is downloaded, Wi-Fi can be off.
+3. Press Ctrl+V in ChatGPT, Claude Code, Codex or Cursor. The agent gets only the text you paste, never your voice.
+
 ---
 
 ## Install
