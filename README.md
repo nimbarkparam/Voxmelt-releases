@@ -18,7 +18,7 @@ In our published benchmark of read speech, Whisper large-v3 on an NVIDIA RTX 308
 
 ## Install
 
-The current version is **1.20.0** ([release notes](https://github.com/nimbarkparam/Voxmelt-releases/releases/latest)).
+The current version is **1.21.0** ([release notes](https://github.com/nimbarkparam/Voxmelt-releases/releases/latest)).
 
 **Recommended - Microsoft Store** (one click, no SmartScreen warning, Store-managed updates):
 
